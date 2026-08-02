@@ -1,0 +1,67 @@
+# Krishiv – Direct Farmer-to-Consumer (F2C) Marketplace
+
+## Project Overview
+Build a full-featured, interactive, mobile-first web prototype for "Krishiv"—a direct marketplace platform that connects consumers directly with local farmers, eliminating middleman commissions and offering fair prices for both parties.
+
+---
+
+## Technical Stack
+- **Framework:** React with TypeScript (Next.js App Router or Vite)
+- **Styling:** Tailwind CSS (Modern, clean, responsive)
+- **UI Components:** Shadcn UI or Radix primitives
+- **Icons:** Lucide React (`lucide-react`)
+- **State Management:** React Context API or Zustand for cart and user state
+
+---
+
+## Color Palette & Theme
+- **Primary:** Emerald/Forest Green (`#059669` / `#047857`)
+- **Secondary:** Earthy Sage (`#D1FAE5`) & Terracotta Warmth (`#D97706`)
+- **Background:** Light off-white (`#F9FAFB`)
+- **Accent Badge:** Bright Organic/Fresh Green
+
+---
+
+## Core Application Modules & Screens
+
+### 1. Header & Navigation Bar
+- **Branding:** "Krishiv" logo with a leaf/sprout icon.
+- **Role Switcher:** Toggle button between **"Consumer View"** and **"Farmer Portal"**.
+- **Location Picker:** Interactive selector (e.g., "Delivering to: Kota, Rajasthan 📍").
+- **Search & Quick Filters:** Search bar with quick tags (*Vegetables, Fruits, Grains, Dairy, Organic*).
+- **Cart Button:** Floating/Header cart icon with dynamic item counter badge and slide-over drawer.
+
+### 2. Consumer Marketplace Screen (Default)
+- **Hero Banner:** "Fresh Harvest directly from local farms to your doorstep."
+- **Category Filter Bar:** Scrollable pills (All, Vegetables, Fruits, Pulses & Grains, Dairy).
+- **Product Card Grid:**
+  - High-quality crop/produce image.
+  - Crop name (e.g., "Organic Farm Tomatoes", "Desi Wheat (Sharbati)").
+  - Farmer Name & Distance Badge (e.g., *Ramesh Kumar • 12 km away*).
+  - Price per unit (e.g., ₹40/kg) with price comparison tag showing traditional market rate vs. direct farm rate.
+  - Interactive **"Add to Cart"** button with quantity control (`+` / `-`).
+
+### 3. Farmer Portal (Seller Mode)
+- **Quick Stats Header:** Cards showing Total Sales (₹), Active Listings, Orders Received.
+- **Add New Crop Form:**
+  - Crop Name & Category drop-down.
+  - Harvest Date picker.
+  - Price per unit (₹/kg or ₹/liter) and Total Quantity Available.
+  - Image upload mock area.
+  - "Publish Listing" button that dynamically adds the item to the consumer marketplace view.
+- **My Inventory List:** Table/Cards showing current listed crops with toggles to mark items as *In Stock* or *Out of Stock*.
+
+### 4. Interactive Cart & Direct Checkout Drawer
+- **Order Summary:** Detailed itemized list of selected farm products.
+- **Fair Pricing Breakdown:**
+  - Direct payout to Farmers (85-90%).
+  - Delivery & Platform charge (10-15%).
+- **Payment Options Mock:** Cash on Delivery, UPI (PhonePe/GPay), Net Banking.
+- **Order Confirmation Modal:** Success screen showing order status, estimated delivery time, and farmer contact option.
+
+---
+
+## Interactive Requirements
+1. **State Persistence:** Adding items to the cart updates the counter and cart drawer in real time.
+2. **Dynamic Listing Update:** Adding a new crop in the Farmer Portal immediately reflects on the Consumer Marketplace screen.
+3. **Responsive Design:** Flawless layout on both mobile screens (375px) and desktop viewports.
